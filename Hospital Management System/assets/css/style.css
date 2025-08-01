@@ -1,0 +1,19 @@
+/*header css*/
+body {
+    background-image: url(./assets/images/about_bg.jpg);
+    background-size: cover;
+}
+.navbar-nav .nav-but {
+    padding: 10px;
+}
+
+.navbar-nav .nav-item {
+    font-size: 20px;
+    margin-left: 20px;
+}
+
+.navbar-nav .nav-item:hover {
+    background-color: rgb(86, 118, 86);
+    border-radius: 10px;
+    color: blue;
+}
